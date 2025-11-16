@@ -1,5 +1,5 @@
 
-# **Hand Gesture Scroller – README**
+# **Hand Gesture Scroller**
 
 ## **Overview**
 
